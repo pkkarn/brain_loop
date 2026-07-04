@@ -1,0 +1,43 @@
+# Environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Databases and RAG data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/backend/chroma_data/
+/backend/brain_loop.db
+
+# Frontend Dependencies and Builds
+node_modules/
+/client/dist/
+/client/build/
+.eslintcache
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs and Tools
+.vscode/
+.idea/
+.claude/
+.gemini/
+*.swp
+
+# Specific user-requested files to exclude
+/deploy.md
